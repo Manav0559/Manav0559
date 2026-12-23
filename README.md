@@ -23,7 +23,7 @@ Multi-asset backtesting + multiplayer paper trading, deployed end-to-end:
 - **Bring-your-own-Python sandbox** — AST allowlist (no imports/dunders/exec) with line-numbered rejections at submission time
 - FastAPI · PostgreSQL · Next.js · WebSockets · **181 tests · CI green · $0/month single-process deploy**
 
-### Now building — [itch-lob-engine](https://github.com/Manav0559/itch-lob-engine)
+### Also built — [itch-lob-engine](https://github.com/Manav0559/itch-lob-engine)
 
 NASDAQ TotalView-ITCH 5.0 order-book reconstruction in C++20: exchange binary
 protocol parsing, order-id book, Catch2 tests, Linux + macOS CI.
