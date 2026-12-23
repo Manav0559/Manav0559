@@ -21,7 +21,7 @@ Multi-asset backtesting + multiplayer paper trading, deployed end-to-end:
 - **Honest statistics** — Deflated Sharpe reported against the *actual* number of trials attempted, purged + embargoed walk-forward CV, triple-barrier meta-labeling, VaR/ES with Cornish-Fisher tails, factor attribution before anything is called alpha
 - **Market frictions** — commission, spread, slippage, and square-root market impact in backtests; Reg-T-style short margin and 2× leverage on a row-locked, Decimal-exact shared ledger in paper trading
 - **Bring-your-own-Python sandbox** — AST allowlist (no imports/dunders/exec) with line-numbered rejections at submission time
-- FastAPI · PostgreSQL · Next.js · WebSockets · **181 tests · CI green · $0/month single-process deploy**
+- FastAPI · PostgreSQL · Next.js · WebSockets · **177 tests · CI green · $0/month single-process deploy**
 
 ### Also built — [itch-lob-engine](https://github.com/Manav0559/itch-lob-engine)
 
@@ -31,6 +31,10 @@ protocol parsing, order-id book, Catch2 tests, Linux + macOS CI.
 benchmark produced it.**
 
 ---
+
+### Competitive programming
+
+[Codeforces Manav_01](https://codeforces.com/profile/Manav_01) (max 1666, Expert) · [LeetCode manavsingla](https://leetcode.com/u/manavsingla/) (Knight, 1966) · [CodeChef knot_tryst_03](https://www.codechef.com/users/knot_tryst_03) (4★)
 
 ### How I evaluate strategies
 
